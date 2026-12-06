@@ -1,0 +1,6 @@
+{
+  "name": "Devouement",
+  "description": "A personal life-management OS with an interactive 24-hour timeline, alarms, habits, tasks, goals, routines, countdowns, calendar, analytics, and journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
